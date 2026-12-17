@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 15,
+  "version": 16,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -50,7 +50,7 @@
     "actors": null,
     "trailer": null,
     "background": null,
-    "url": "{url}",
+    "url": null,
     "recommendations": {
       "item": "div.bixbox div.listupd article",
       "title": null,
