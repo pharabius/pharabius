@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 5,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -79,8 +79,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["vip", "gd", "rumble", "voe", "moly"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null
