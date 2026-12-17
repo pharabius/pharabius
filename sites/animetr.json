@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "animetr",
-  "name": "AnimeTR",
+  "name": "AnimeTR Pha",
   "mainUrl": "https://animetr.co",
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/seriler?title={query}",
