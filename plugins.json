@@ -38,25 +38,5 @@
         "description": "Asya Animeleri Pha (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AsyaAnimeleriPha.cs3",
         "name": "AsyaAnimeleriPha"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
-        "fileHash": "sha256-f848e1f6f6f81ef7a2c7301881c2f5356f6f11d41ed05be8012784b56661c7ab",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/pharabius/pharabius",
-        "fileSize": 332537,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "pharabius"
-        ],
-        "tvTypes": [
-            "Anime"
-        ],
-        "version": 28001,
-        "internalName": "YeniPhaPaket",
-        "description": "2 siteli paket: AnimeTR Pha, Asya Animeleri Pha \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/YeniPhaPaket.cs3",
-        "name": "YeniPhaPaket"
     }
 ]
