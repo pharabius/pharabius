@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -25,18 +25,8 @@
   "mainPage": [
     {
       "name": "Son Eklenenler",
-      "url": "{mainUrl}/series/?page={page}&order=Update",
-      "item": null
-    },
-    {
-      "name": "Seri Arama",
-      "url": "{mainUrl}/series/page/{page}/",
-      "item": null
-    },
-    {
-      "name": "Şaşırt Beni!",
-      "url": "{mainUrl}/random",
-      "item": null
+      "url": "{mainUrl}/page/{page}/",
+      "item": "doç.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
     }
   ],
   "load": {
