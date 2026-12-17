@@ -1,11 +1,12 @@
 {
-  "builtAt": "2026-12-17T15:49:37.234Z",
+  "builtAt": "2026-12-17T15:51:06.870Z",
   "repo": "pharabius/pharabius",
-  "sites": 1,
+  "sites": 2,
   "bundles": 0,
   "cloudstreamModules": [
-    "AnimeTR"
+    "AnimeTRPha",
+    "AsyaAnimeleriPha"
   ],
-  "nuvioProviders": 1,
+  "nuvioProviders": 2,
   "errors": []
 }
