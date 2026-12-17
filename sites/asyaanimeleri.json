@@ -4,9 +4,9 @@
   "name": "Asya Animeleri Pha",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["Anime"],
   "iconUrl": "",
-  "version": 9,
+  "version": 10,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -26,22 +26,7 @@
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/page/{page}/",
-      "item": null
-    },
-    {
-      "name": "AZ Liste",
-      "url": "{mainUrl}/az-liste/page/{page}/",
-      "item": null
-    },
-    {
-      "name": "Seri Arama",
-      "url": "{mainUrl}/series/page/{page}/",
-      "item": null
-    },
-    {
-      "name": "Şaşırt Beni!",
-      "url": "{mainUrl}/random",
-      "item": null
+      "item": "doç.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
     }
   ],
   "load": {
@@ -51,7 +36,7 @@
     "year": "[class*=date]@text~~((?:19|20)\\d{2})",
     "tags": "div.genxed a@text",
     "episodes": {
-      "item": "div.eplister ul li",
+      "item": "div.ep1-num@text~~(\\d+)",
       "href": "a@href",
       "name": "div.epl-title@text || a@text",
       "season": null,
@@ -84,8 +69,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": [],
-    "only": false,
+    "prefer": ["vip", "gd", "rumble", "voe", "moly"],
+    "only": true,
     "headers": null,
     "chain": null,
     "chainPage": null
