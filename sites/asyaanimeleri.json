@@ -4,9 +4,9 @@
   "name": "Asya Animeleri Pha",
   "mainUrl": "https://asyaanimeleri.top",
   "lang": "tr",
-  "types": ["Anime"],
+  "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 7,
+  "version": 9,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -26,7 +26,22 @@
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/page/{page}/",
-      "item": "doç.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
+      "item": null
+    },
+    {
+      "name": "AZ Liste",
+      "url": "{mainUrl}/az-liste/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Seri Arama",
+      "url": "{mainUrl}/series/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Şaşırt Beni!",
+      "url": "{mainUrl}/random",
+      "item": null
     }
   ],
   "load": {
@@ -36,7 +51,7 @@
     "year": "[class*=date]@text~~((?:19|20)\\d{2})",
     "tags": "div.genxed a@text",
     "episodes": {
-      "item": "div.ep1-num@text~~(\\d+)",
+      "item": "div.eplister ul li",
       "href": "a@href",
       "name": "div.epl-title@text || a@text",
       "season": null,
@@ -69,8 +84,8 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": ["vip", "gd", "rumble", "voe", "moly"],
-    "only": true,
+    "prefer": [],
+    "only": false,
     "headers": null,
     "chain": null,
     "chainPage": null
