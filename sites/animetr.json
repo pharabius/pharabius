@@ -4,9 +4,9 @@
   "name": "AnimeTR",
   "mainUrl": "https://animetr.co",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["Anime"],
   "iconUrl": "",
-  "version": 1,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/seriler?title={query}",
