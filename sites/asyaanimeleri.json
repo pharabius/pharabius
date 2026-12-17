@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 13,
+  "version": 14,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -36,11 +36,11 @@
     "year": "[class*=date]@text~~((?:19|20)\\d{2})",
     "tags": "div.genxed a@text",
     "episodes": {
-      "item": "div.eplister ul li || div.episodelist ul li || ul.clstyle li",
+      "item": "div.eplister ul li, div.episodelist ul li",
       "href": "a@href",
-      "name": "div.epl-title@text || h3@text || a@title || a@text",
+      "name": "div.epl-title@text || a@text",
       "season": null,
-      "episode": "div.epl-num@text~~(\\d+) || span@text~~(\\d+)",
+      "episode": "div.epl-num@text~~(\\d+)",
       "seasonPages": null,
       "poster": null,
       "plot": null
