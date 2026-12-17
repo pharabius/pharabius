@@ -10,6 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/pharabius/phar
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/pharabius/builds/manifest.json`
 
 ## Siteler
-- **AnimeTR Pha** — https://animetr.co
 - **Asya Animeleri Pha** — https://asyaanimeleri.top
 
