@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 10,
+  "version": 11,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -26,7 +26,7 @@
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/page/{page}/",
-      "item": "doç.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
+      "item": "div.bixbox:has(h3:contains(Son Eklenenler)) div.listupd article"
     }
   ],
   "load": {
