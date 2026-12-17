@@ -21,10 +21,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-25b9935412d64de5dfd9f8948196a8335ec541b67d4d445790411659c7179490",
+        "fileHash": "sha256-1922ecbf1de8334388607b4cf277e078078698df4d91e1a56b137272342492f1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pharabius",
-        "fileSize": 331604,
+        "fileSize": 331569,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -33,7 +33,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 28006,
+        "version": 28010,
         "internalName": "AsyaAnimeleriPha",
         "description": "Asya Animeleri Pha (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AsyaAnimeleriPha.cs3",
@@ -41,10 +41,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
-        "fileHash": "sha256-6aa7f074b882712d945a692e6c3f154926e70356c092fb6455a25c58bd7126de",
+        "fileHash": "sha256-f848e1f6f6f81ef7a2c7301881c2f5356f6f11d41ed05be8012784b56661c7ab",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pharabius",
-        "fileSize": 332577,
+        "fileSize": 332537,
         "status": 1,
         "language": "tr",
         "authors": [
