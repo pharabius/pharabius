@@ -1,30 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
-        "fileHash": "sha256-7a559e74d7837ac9dc29f40d8ceffad3ebb4d4ea95cd8253a1b3275b91727a55",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/pharabius/pharabius",
-        "fileSize": 331219,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "pharabius"
-        ],
-        "tvTypes": [
-            "Anime"
-        ],
-        "version": 28004,
-        "internalName": "AnimeTRPha",
-        "description": "AnimeTR Pha (animetr.co) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AnimeTRPha.cs3",
-        "name": "AnimeTRPha"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
-        "fileHash": "sha256-b478fa39f0897014849165ec55ce29c08619f9f1f4e12fbc16178f1413aa86f2",
+        "fileHash": "sha256-d41f834cf8ea3450fa515732982433677d3b0398a36fd85e3eac48521973d2fa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/pharabius/pharabius",
-        "fileSize": 331656,
+        "fileSize": 331615,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -33,7 +13,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 28014,
+        "version": 28015,
         "internalName": "AsyaAnimeleriPha",
         "description": "Asya Animeleri Pha (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AsyaAnimeleriPha.cs3",
