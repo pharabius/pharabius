@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 17,
+  "version": 18,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -74,7 +74,16 @@
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
-    "prefer": ["mvpx", "vip", "gd", "rumble", "voe", "moly"],
+    "prefer": [
+      "rumble",
+      "vip",
+      "vmptp",
+      "mvpx",
+      "drıve.google",
+      "asyaanimeleri.pw",
+      "voe",
+      "moly"
+    ],
     "only": false,
     "headers": null,
     "chain": null,
