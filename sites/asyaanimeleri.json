@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Anime"],
   "iconUrl": "",
-  "version": 12,
+  "version": 13,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -36,22 +36,27 @@
     "year": "[class*=date]@text~~((?:19|20)\\d{2})",
     "tags": "div.genxed a@text",
     "episodes": {
-      "item": "div.ep1-num@text~~(\\d+)",
+      "item": "div.eplister ul li || div.episodelist ul li || ul.clstyle li",
       "href": "a@href",
-      "name": "div.epl-title@text || a@text",
+      "name": "div.epl-title@text || h3@text || a@title || a@text",
       "season": null,
-      "episode": "div.epl-num@text",
+      "episode": "div.epl-num@text~~(\\d+) || span@text~~(\\d+)",
       "seasonPages": null,
       "poster": null,
       "plot": null
     },
-    "rating": "div.rating strong@text",
+    "rating": null,
     "duration": null,
     "actors": null,
     "trailer": null,
     "background": null,
-    "url": null,
-    "recommendations": null
+    "url": "{url}",
+    "recommendations": {
+      "item": "div.bixbox div.listupd article",
+      "title": null,
+      "href": null,
+      "poster": null
+    }
   },
   "links": {
     "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || div.player-embed iframe@src || div#pembed iframe@src",
