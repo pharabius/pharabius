@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
+        "fileHash": "sha256-5a12161908ef5bd285ba2c31635a755f1c8deea19debc2d1ea48c9326ab5514f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/pharabius/pharabius",
+        "fileSize": 331116,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "pharabius"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 28003,
+        "internalName": "AnimeTR",
+        "description": "AnimeTR (animetr.co) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/AnimeTR.cs3",
+        "name": "AnimeTR"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
         "fileHash": "sha256-1bf57b654b374e8bfb7a3239e83e5978d2ff521bd0575baa432a049d6516848e",
         "apiVersion": 1,
