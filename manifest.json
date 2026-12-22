@@ -5,6 +5,27 @@
   "author": "pharabius",
   "scrapers": [
     {
+      "id": "animetr",
+      "name": "AnimeTR",
+      "description": "animetr.co — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.3",
+      "author": "pharabius",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animetr.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animetr.co&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "asyaanimeleri",
       "name": "Asya Animeleri Pha",
       "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
