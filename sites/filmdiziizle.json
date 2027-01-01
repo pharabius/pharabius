@@ -2,21 +2,24 @@
   "schema": 1,
   "id": "filmdiziizle",
   "name": "Film & Dizi İzle",
-  "mainUrl": "https://www.sinecini.com",
+  "mainUrl": "https://sinecini.com",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
-  "headers": {},
+  "version": 3,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+    "Referer": "https://sinecini.com/"
+  },
   "search": {
-    "url": "{mainUrl}/ || {mainUrl}/filmler || {mainUrl}/diziler || {mainUrl}/tur/action || {mainUrl}/tur/comedy || {mainUrl}/tur/drama || {mainUrl}/tur/scifi || {mainUrl}/tur/thriller",
+    "url": "{mainUrl}/?s={query}",
     "method": "GET",
     "body": null,
-    "item": "#root div > article",
-    "title": "a@text || @text",
-    "href": "a@href",
-    "poster": "img@src",
-    "year": null,
+    "item": "#root article, #root [class*='card'], #root a[href*='/film'], #root a[href*='/dizi']",
+    "title": "h2@text || h3@text || [class*='title']@text || a@title || a@text || @text",
+    "href": "a@href || @href",
+    "poster": "img@src || img@data-src || img@data-lazy-src",
+    "year": "[class*='year']@text || time@text",
     "base": null,
     "itemUrl": null,
     "jsonVar": null,
@@ -26,52 +29,52 @@
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Tüm Filmler",
       "url": "{mainUrl}/filmler",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Tüm Diziler",
       "url": "{mainUrl}/diziler",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
-      "name": "Aksiyon",
-      "url": "{mainUrl}/tur/action",
-      "item": null
+      "name": "Aksiyon & Macera",
+      "url": "{mainUrl}/tur/aksiyon-macera",
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Komedi",
       "url": "{mainUrl}/tur/comedy",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Dram",
       "url": "{mainUrl}/tur/drama",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Bilim Kurgu",
       "url": "{mainUrl}/tur/scifi",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Gerilim",
       "url": "{mainUrl}/tur/thriller",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     },
     {
       "name": "Korku",
       "url": "{mainUrl}/tur/horror",
-      "item": null
+      "item": "#root article, #root [class*='card']"
     }
   ],
   "load": {
     "title": "h1@text || meta[property=og:title]@content || title@text",
-    "poster": "meta[property=og:image]@content",
+    "poster": "meta[property=og:image]@content || img[class*='poster']@src",
     "plot": "meta[property=og:description]@content || meta[name=description]@content",
     "year": null,
     "tags": null,
@@ -80,13 +83,13 @@
     "duration": null,
     "actors": null,
     "trailer": null,
-    "background": null,
+    "background": "meta[property=og:image]@content",
     "url": null,
     "recommendations": {
-      "item": "#root div > article",
-      "title": "a@text || @text",
-      "href": "a@href",
-      "poster": "img@src"
+      "item": "#root article, #root [class*='card']",
+      "title": "h2@text || h3@text || a@text || @text",
+      "href": "a@href || @href",
+      "poster": "img@src || img@data-src"
     }
   },
   "links": {
@@ -100,14 +103,16 @@
       "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
       "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
     ],
-    "followDepth": 2,
-    "referer": null,
+    "followDepth": 3,
+    "referer": "https://sinecini.com/",
     "useExtractors": true,
     "capturedHosts": [],
     "ajax": [],
     "prefer": [],
     "only": false,
-    "headers": null,
+    "headers": {
+      "Referer": "https://sinecini.com/"
+    },
     "chain": null,
     "chainPage": null
   },
