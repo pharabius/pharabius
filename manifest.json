@@ -1,6 +1,6 @@
 {
   "name": "pharabius eklentileri",
-  "version": "2026.12.25",
+  "version": "2027.1.1",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "pharabius",
   "scrapers": [
@@ -37,6 +37,28 @@
       "filename": "providers/asyaanimeleri.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.is — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "pharabius",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.is&sz=128",
       "contentLanguage": [
         "tr"
       ],
