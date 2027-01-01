@@ -47,6 +47,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmdiziizle",
+      "name": "Film & Dizi İzle",
+      "description": "sinecini.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "pharabius",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=sinecini.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "hdfilmcehennemi",
       "name": "Hdfilmcehennemi",
       "description": "hdfilmcehennemi.is — Pêvek ile üretildi · Pêvek ile yapılmıştır",
