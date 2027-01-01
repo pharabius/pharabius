@@ -50,7 +50,7 @@
       "id": "filmdiziizle",
       "name": "Film & Dizi İzle",
       "description": "sinecini.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
+      "version": "28.0.3",
       "author": "pharabius",
       "supportedTypes": [
         "movie",

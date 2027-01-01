@@ -12,6 +12,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/pharabius/
 ## Siteler
 - **AnimeTR** — https://animetr.co
 - **Asya Animeleri Pha** — https://asyaanimeleri.top
-- **Film & Dizi İzle** — https://www.sinecini.com
+- **Film & Dizi İzle** — https://sinecini.com
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.is
 
