@@ -40,6 +40,27 @@
         "name": "AsyaAnimeleriPha"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sinecini.com&sz=128",
+        "fileHash": "sha256-83cbb5faf39237bb5051ea08f06bcadc18f5d9a2033189e74fdf5becd3ff24f6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/pharabius/pharabius",
+        "fileSize": 331494,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "pharabius"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "FilmDiziIzle",
+        "description": "Film & Dizi \u0130zle (sinecini.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/pharabius/pharabius/builds/FilmDiziIzle.cs3",
+        "name": "FilmDiziIzle"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.is&sz=128",
         "fileHash": "sha256-3b06f14639301b8e63bc9922bd62c3d67cc5e669a1b46ddbca242745a57c4b23",
         "apiVersion": 1,
